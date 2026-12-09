@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veille Technologique - OZKAN Hamza</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <style>
+        /* --- STYLES SPÉCIFIQUES POUR LA VEILLE TECHNOLOGIQUE --- */
+        .veille-intro-box {
+            background-color: #1a1a1a;
+            border: 1px solid #333;
+            border-left: 4px solid var(--accent-color, #00ffff);
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 3rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .veille-intro-box h3 {
+            margin-top: 0;
+            color: var(--accent-color, #00ffff);
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+        }
+
+        .veille-intro-box p {
+            color: #e0e0e0;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        /* Grille des outils de veille */
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .tool-item {
+            background-color: #141414;
+            border: 1px solid #2b2b2b;
+            border-radius: 6px;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .tool-item h4 {
+            margin: 0 0 8px 0;
+            color: var(--accent-color, #00ffff);
+            font-size: 1.05rem;
+        }
+
+        .tool-item p {
+            margin: 0;
+            font-size: 0.88rem;
+            color: #cccccc;
+        }
+
+        /* Cartes d'articles de veille */
+        .article-card {
+            background-color: #1a1a1a;
+            border: 1px solid #333;
+            border-left: 4px solid var(--accent-color, #00ffff);
+            border-radius: 8px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .article-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 20px rgba(0, 255, 255, 0.12);
+        }
+
+        .article-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            font-size: 0.82rem;
+        }
+
+        .article-tag {
+            background-color: rgba(0, 255, 255, 0.1);
+            color: var(--accent-color, #00ffff);
+            border: 1px solid var(--accent-color, #00ffff);
+            padding: 3px 9px;
+            border-radius: 4px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .article-date {
+            color: #999999;
+        }
+
+        .article-card h3 {
+            margin: 0 0 10px 0;
+            color: #ffffff;
+            font-size: 1.15rem;
+        }
+
+        .article-card p {
+            color: #cccccc;
+            font-size: 0.92rem;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        .article-source {
+            font-size: 0.85rem;
+            color: #888888;
+            margin-bottom: 12px;
+        }
+
+        .article-link {
+            color: var(--accent-color, #00ffff);
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.92rem;
+        }
+
+        .article-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Encadré synthèse PDF */
+        .veille-doc-box {
+            background-color: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 8px;
+            padding: 20px 25px;
+            margin-top: 3rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .btn-veille {
+            display: inline-block;
+            padding: 10px 18px;
+            background-color: transparent;
+            border: 1px solid var(--accent-color, #00ffff);
+            color: var(--accent-color, #00ffff) !important;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .btn-veille:hover {
+            background-color: var(--accent-color, #00ffff);
+            color: #111111 !important;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="header-nav">
+        <ul class="nav-list">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="Profil.html">Profil</a></li>
+            <li><a href="Entreprise.html">Entreprise</a></li>
+            <li><a href="Competences.html">Compétences & Projets</a></li>
+            <li><a href="Veille.html">Veille Technologique</a></li>
+            <li><a href="contact.html">Contact & CV</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <h2 class="section-title">Veille Technologique</h2>
+
+        <!-- ================= PRÉSENTATION & MÉTHODOLOGIE ================= -->
+        <div class="veille-intro-box">
+            <h3>Qu'est-ce que la veille technologique et comment je l'organise ?</h3>
+            <p>
+                La veille technologique consiste à s'informer de façon systématique et régulière sur les évolutions techniques, les nouvelles failles de sécurité et les innovations matérielles ou logicielles du secteur informatique. En tant qu'étudiant en <strong>BTS SIO option SISR</strong>, elle me permet d'anticiper les menaces et de maintenir mes compétences à jour sur l'administration des systèmes et des réseaux.
+            </p>
+            <p>
+                <strong>Sujet principal suivi :</strong> <em>La sécurisation des infrastructures réseaux et systèmes (Zero Trust, haute disponibilité et défense contre les cybermenaces).</em>
+            </p>
+
+            <!-- Outils utilisés -->
+            <div class="tools-grid">
+                <div class="tool-item">
+                    <h4>Feedly (Flux RSS)</h4>
+                    <p>Centralisation quotidienne des articles spécialisés (IT-Connect, Le Monde Informatique, ZDNet).</p>
+                </div>
+                <div class="tool-item">
+                    <h4>CERT-FR / ANSSI</h4>
+                    <p>Suivi des alertes de sécurité, vulnérabilités critiques (CVE) et bonnes pratiques d'hygiène informatique.</p>
+                </div>
+                <div class="tool-item">
+                    <h4>Google Alertes</h4>
+                    <p>Notifications automatiques par mots-clés (Windows Server, Debian, Cisco, Zero Trust, Virtualisation).</p>
+                </div>
+                <div class="tool-item">
+                    <h4>Docs & YouTube Tech</h4>
+                    <p>Autoformation via les documentations constructeurs (Cisco, HP, Microsoft) et vidéos techniques.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= ARTICLES & SUJETS SUIVIS ================= -->
+        <h2 class="section-title">Thématiques & Synthèses d'Actualités</h2>
+
+        <div class="cards-grid">
+
+            <!-- ARTICLE 1 -->
+            <article class="article-card">
+                <div>
+                    <div class="article-meta">
+                        <span class="article-tag">Cybersécurité</span>
+                        <span class="article-date">2026</span>
+                    </div>
+                    <h3>L'architecture Zero Trust : « Ne jamais faire confiance, toujours vérifier »</h3>
+                    <p>
+                        Analyse de l'évolution des réseaux d'entreprise face à l'abandon du modèle périmétrique classique. Mise en place de la segmentation réseau (VLAN, ACL), de l'authentification forte et du principe du moindre privilège.
+                    </p>
+                </div>
+                <div>
+                    <div class="article-source">Source : ANSSI / Documentation Cisco</div>
+                    <a href="https://www.ssi.gouv.fr/" target="_blank" rel="noopener noreferrer" class="article-link">Consulter la ressource &rarr;</a>
+                </div>
+            </article>
+
+            <!-- ARTICLE 2 -->
+            <article class="article-card">
+                <div>
+                    <div class="article-meta">
+                        <span class="article-tag">Systèmes & Linux</span>
+                        <span class="article-date">2026</span>
+                    </div>
+                    <h3>Debian 13 (Trixie) et la haute disponibilité des services Web</h3>
+                    <p>
+                        Suivi des nouveautés de Debian 13 en environnement serveur : durcissement de la sécurité (SSL/TLS), réplication de bases de données MariaDB/MySQL et répartition de charge avec HAProxy et Keepalived (VRRP).
+                    </p>
+                </div>
+                <div>
+                    <div class="article-source">Source : Debian.org / IT-Connect</div>
+                    <a href="https://www.it-connect.fr/" target="_blank" rel="noopener noreferrer" class="article-link">Consulter la ressource &rarr;</a>
+                </div>
+            </article>
+
+            <!-- ARTICLE 3 -->
+            <article class="article-card">
+                <div>
+                    <div class="article-meta">
+                        <span class="article-tag">Supervision & Parc</span>
+                        <span class="article-date">2026</span>
+                    </div>
+                    <h3>L'évolution de la supervision réseau et de l'ITSM (SNMPv3, PRTG, GLPI)</h3>
+                    <p>
+                        Importance du chiffrement des flux de supervision avec SNMPv3 (remplaçant les communautés en clair) et couplage des outils d'inventaire automatisé avec la gestion des incidents selon le référentiel ITIL.
+                    </p>
+                </div>
+                <div>
+                    <div class="article-source">Source : Paessler / GLPI Project</div>
+                    <a href="https://www.fr.paessler.com/prtg" target="_blank" rel="noopener noreferrer" class="article-link">Consulter la ressource &rarr;</a>
+                </div>
+            </article>
+
+            <!-- ARTICLE 4 -->
+            <article class="article-card">
+                <div>
+                    <div class="article-meta">
+                        <span class="article-tag">Hardware & Marché</span>
+                        <span class="article-date">2026</span>
+                    </div>
+                    <h3>Fluctuations du marché des composants (CPU, GPU, DDR5, SSD)</h3>
+                    <p>
+                        Suivi économique et technique réalisé en parallèle de mon stage : évolution des architectures processeurs, impact des tensions d'approvisionnement sur les coûts d'infrastructure (TCO) et choix matériels.
+                    </p>
+                </div>
+                <div>
+                    <div class="article-source">Source : Veille terrain & presse spécialisée</div>
+                    <a href="Entreprise.html" class="article-link">Voir le lien avec mon stage &rarr;</a>
+                </div>
+            </article>
+
+        </div>
+
+        <!-- ================= SUPPORT DE VEILLE PDF (OPTIONNEL) ================= -->
+        <div class="veille-doc-box">
+            <div>
+                <h3 style="margin: 0 0 5px 0; color: var(--accent-color, #00ffff);">Dossier de Veille Technologique</h3>
+                <p style="margin: 0; color: #cccccc; font-size: 0.92rem;">
+                    Support de présentation et synthèse complète de ma veille pour l'épreuve E5 (à compléter).
+                </p>
+            </div>
+            <!-- Remplace '#' par 'Projet/ton_fichier_veille.pdf' quand tu auras ton PDF -->
+            <a href="#" class="btn-veille">Consulter le support (PDF) &rarr;</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 OZKAN Hamza | Portfolio Technique | <a href="#">Mentions Légales</a></p>
+    </footer>
+
+</body>
+</html>
