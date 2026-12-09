@@ -3,55 +3,239 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Entreprise - Expérience Professionnelle</title>
+    <title>Expériences en Entreprise - OZKAN Hamza</title>
     <link rel="stylesheet" href="portfolio.css">
+    <style>
+        /* --- STYLES SPÉCIFIQUES POUR LA PAGE ENTREPRISE / STAGES --- */
+        .stage-card {
+            background-color: #1a1a1a;
+            border: 1px solid #333;
+            border-left: 4px solid var(--accent-color, #00ffff);
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 3rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .stage-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #333;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+            gap: 10px;
+        }
+
+        .stage-header h3 {
+            margin: 0;
+            color: var(--accent-color, #00ffff);
+            font-size: 1.5rem;
+        }
+
+        .stage-badge {
+            background-color: rgba(0, 255, 255, 0.1);
+            color: var(--accent-color, #00ffff);
+            border: 1px solid var(--accent-color, #00ffff);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+
+        .company-info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            background-color: #141414;
+            padding: 15px 20px;
+            border-radius: 6px;
+            margin-bottom: 25px;
+            border: 1px solid #2a2a2a;
+        }
+
+        .company-info-grid p {
+            margin: 5px 0;
+            font-size: 0.92rem;
+            color: #d8d8d8;
+        }
+
+        .company-info-grid strong {
+            color: var(--accent-color, #00ffff);
+        }
+
+        .activities-title {
+            color: #ffffff;
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            text-decoration: underline;
+            text-decoration-color: var(--accent-color, #00ffff);
+            text-underline-offset: 5px;
+        }
+
+        .activities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .activity-box {
+            background-color: #151515;
+            border: 1px solid #2b2b2b;
+            border-radius: 6px;
+            padding: 15px;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .activity-box:hover {
+            transform: translateY(-3px);
+            border-color: var(--accent-color, #00ffff);
+        }
+
+        .activity-box h4 {
+            margin: 0 0 8px 0;
+            color: var(--accent-color, #00ffff);
+            font-size: 1rem;
+        }
+
+        .activity-box p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #cccccc;
+            line-height: 1.5;
+        }
+
+        .stage-footer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 15px;
+            border-top: 1px solid #333;
+            gap: 15px;
+        }
+
+        .btn-rapport {
+            display: inline-block;
+            padding: 10px 18px;
+            background-color: transparent;
+            border: 1px solid var(--accent-color, #00ffff);
+            color: var(--accent-color, #00ffff) !important;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .btn-rapport:hover {
+            background-color: var(--accent-color, #00ffff);
+            color: #111111 !important;
+        }
+    </style>
 </head>
 <body>
 
     <nav class="header-nav">
         <ul class="nav-list">
-            <li><a href="portfolio.html">Accueil</a></li>
+            <li><a href="index.html">Accueil</a></li>
             <li><a href="Profil.html">Profil</a></li>
             <li><a href="Entreprise.html">Entreprise</a></li>
-            <li><a href="Competences.html">Compétences & Projet</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="Competences.html">Compétences & Projets</a></li>
+            <li><a href="Veille.html">Veille Technologique</a></li>
+            <li><a href="contact.html">Contact & CV</a></li>
         </ul>
     </nav>
 
     <div class="container">
 
-        <section id="entreprise">
-            <h2 class="section-title">Mon Expérience en Entreprise</h2>
-            
-            <div class="entreprise-card">
-                <h3>Stage chez INGEDUS à Metz</h3>
-                <p>
-                    Dans le cadre de ma formation, j'aurai l'opportunité d'effectuer un stage 
-                    en administration systèmes et réseaux au sein de la société **INGEDUS**, 
-                    située à **Metz**.
-                </p>
-                <div class="entreprise-info">
-                    <div class="info-item">
-                        <strong>Lieu</strong>
-                        <span>Metz</span>
-                    </div>
-                    <div class="info-item">
-                        <strong>Période du Stage</strong>
-                        <span>Du 11/05 au 15/06</span>
-                    </div>
-                    <div class="info-item">
-                        <strong>Objectifs</strong>
-                        <span>Mise en pratique des compétences SISR et découverte de l'environnement professionnel.</span>
-                    </div>
+        <h2 class="section-title">Mes Expériences en Milieu Professionnel</h2>
+
+        <!-- ================= STAGE 1ÈRE ANNÉE : INGEDUS ================= -->
+        <div class="stage-card">
+            <div class="stage-header">
+                <h3>Stage de 1ère Année — INGEDUS.COM</h3>
+                <span class="stage-badge">Du 11/05/2026 au 12/06/2026 (5 semaines)</span>
+            </div>
+
+            <div class="company-info-grid">
+                <div>
+                    <p><strong>Entreprise :</strong> INGEDUS.COM (SARL)</p>
+                    <p><strong>Activité :</strong> Production, assemblage et vente de PC, SAV</p>
+                    <p><strong>Adresse :</strong> 14 Rue des Charpentiers, 57070 Metz</p>
+                </div>
+                <div>
+                    <p><strong>Service d'accueil :</strong> Service Informatique & Atelier Technique</p>
+                    <p><strong>Durée :</strong> 5 semaines (Stage de 1ère année BTS SIO)</p>
+                    <p><strong>Environnement :</strong> Atelier de montage, bancs de test, espace vente et dépôt</p>
                 </div>
             </div>
 
-            </section>
+            <p style="color: #e0e0e0; line-height: 1.6; margin-bottom: 20px;">
+                Au cours de cette immersion professionnelle de cinq semaines au sein de la boutique et de l'atelier technique d'Ingedus à Metz, j'ai participé à l'ensemble du cycle de vie matériel et logiciel des équipements informatiques destinés aux particuliers et professionnels.
+            </p>
+
+            <h4 class="activities-title">Missions et Activités Réalisées</h4>
+            <div class="activities-grid">
+
+                <div class="activity-box">
+                    <h4>1. Assemblage & Montage de PC</h4>
+                    <p>Montage complet de configurations sur mesure (bureautique, gaming, watercooling AIO), gestion du câblage (cable management) et vérification matérielle via le BIOS.</p>
+                </div>
+
+                <div class="activity-box">
+                    <h4>2. Déploiement & Installation OS</h4>
+                    <p>Installation et activation de Windows 11 (licences OEM/Retail), déploiement réseau (PXE / Network Stack), installation des pilotes et mises à jour de sécurité.</p>
+                </div>
+
+                <div class="activity-box">
+                    <h4>3. Service Après-Vente (SAV) & Diagnostic</h4>
+                    <p>Prise en charge des pannes matérielles et logicielles, tests de stabilité mémoire (MemTest86) et stockage, remplacement de composants défectueux (cartes mères, GPU).</p>
+                </div>
+
+                <div class="activity-box">
+                    <h4>4. Administration Active Directory</h4>
+                    <p>Création de comptes utilisateurs dans l'annuaire AD DS, sécurisation des mots de passe initiaux et attribution des droits d'accès via les groupes de sécurité.</p>
+                </div>
+
+                <div class="activity-box">
+                    <h4>5. Conseil Client & Vente Technique</h4>
+                    <p>Analyse des besoins clients (bureautique, création, pro), proposition de configurations matérielles adaptées, équipements périphériques et accompagnement.</p>
+                </div>
+
+                <div class="activity-box">
+                    <h4>6. Veille Tarifaire & Gestion de Stock</h4>
+                    <p>Suivi des fluctuations des prix des composants (CPU, GPU, SSD), mise à jour des tarifs dans le logiciel de gestion (ERP) et actualisation de l'affichage en rayon.</p>
+                </div>
+
+            </div>
+
+            <div class="stage-footer">
+                <p style="margin: 0; font-size: 0.9rem; color: #aaa;">
+                    <strong>Document associé :</strong> Rapport de stage complet, suivi hebdomadaire et attestation.
+                </p>
+                <a href="Projet/E5_OZKAN_HAMZA_CR stage1 (1) (1).pdf" target="_blank" rel="noopener noreferrer" class="btn-rapport">
+                    Consulter le compte-rendu de stage (PDF) &rarr;
+                </a>
+            </div>
+        </div>
+
+        <!-- ================= STAGE 2ÈME ANNÉE (EMPLACEMENT FUTUR) ================= -->
+        <div class="stage-card" style="opacity: 0.85;">
+            <div class="stage-header">
+                <h3>Stage de 2ème Année — À venir</h3>
+                <span class="stage-badge">Session 2027</span>
+            </div>
+            <p style="color: #cccccc; margin: 0;">
+                Emplacement réservé pour la présentation de mon stage de deuxième année de BTS SIO (option SISR) et son compte-rendu associé.
+            </p>
+        </div>
 
     </div>
 
     <footer>
-        <p>&copy; 2026 OZKAN Hamza | Portfolio Technique. | <a href="#">Mentions Légales</a></p>
+        <p>&copy; 2026 OZKAN Hamza | Portfolio Technique | <a href="#">Mentions Légales</a></p>
     </footer>
 
 </body>
